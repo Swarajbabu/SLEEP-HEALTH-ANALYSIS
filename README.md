@@ -238,25 +238,24 @@ SLEEP-HEALTH-ANALYSIS/
 │   ├── download (2).png                   # Average Cognitive Performance by Risk Category
 │   ├── download (3).png                   # Average Sleep Duration (Hours) by Risk Category
 │   ├── download.png                       # Average Sleep Quality Score by Risk Category
-│   ├── lpu_logo.png                       # Official Lovely Professional University transparent logo
 │   └── Screenshot 2026-10-24 *.png        # Notebook execution & pipeline verification screenshots
-├── ppt/                                   # Academic Defense Presentation & Slide Previews
-│   ├── slides/                            # High-resolution 1080p slide renders (Slide1.PNG to Slide13.PNG)
-│   ├── README.md                          # Complete presentation manual, speaker scripts & viva Q&A
-│   └── Sleep_Health_Cluster_Computing_Presentation.pptx  # Master 13-slide PowerPoint presentation
-├── Project Report.pdf                     # Complete 16-page formal academic project report
+├── ppt/                                   # Project Presentation Deck & Assets
+│   ├── assets/                            # Presentation chart assets
+│   ├── README.md                          # Presentation notes & Q&A manual
+│   └── Sleep_Health_Cluster_Computing_Presentation.pptx  # 13-slide CodeAlpha Minor Project presentation
+├── Project Report.pdf                     # 19-page CodeAlpha Minor Project report
 ├── Project.ipynb                          # Executable Google Colab / PySpark Jupyter Notebook
 ├── sleep_health_dataset.csv               # 100,000-record sleep health dataset (14.87 MB)
-└── README.md                              # Comprehensive project documentation
+└── README.md                              # Project documentation
 ```
 
 ---
 
-## 📽️ Project Presentation & Defense Deck
+## 📽️ Project Presentation Deck
 
-An executive-level, 13-slide academic presentation deck has been designed and stored in the [`ppt/`](./ppt/) directory:
+A 13-slide CodeAlpha Minor Project presentation deck is stored in the [`ppt/`](./ppt/) directory:
 - **Direct Download**: [`ppt/Sleep_Health_Cluster_Computing_Presentation.pptx`](./ppt/Sleep_Health_Cluster_Computing_Presentation.pptx)
-- **Slide Previews & Speaker Scripts**: [`ppt/README.md`](./ppt/README.md) contains full 1080p slide renders, verbatim 10-minute presentation transcripts, and the **Top 10 Faculty Viva Voce Questions & Model Answers**.
+- **Presentation Notes & Q&A**: [`ppt/README.md`](./ppt/README.md) contains speaker scripts and technical Q&A notes.
 
 ---
 
@@ -268,16 +267,12 @@ An executive-level, 13-slide academic presentation deck has been designed and st
 
 ---
 
-## 👨‍💻 Academic Metadata & Author Details
+## 👨‍💻 Project Metadata & Author Details
 
-- **Author**: Vecha Laxmi Swaraj Babu
-- **Registration Number**: 12307477
-- **Roll Number**: 45
-- **Course Code**: INT315 / NT315
-- **Course Title**: Cluster Computing
-- **Academic Assessment**: CA1 Project
-- **Faculty Supervisor**: Dr. / Prof. Pardeep Kumar
-- **Institution**: School of Computer Science, Lovely Professional University
+- **Submitted by**: Vecha Laxmi Swaraj Babu
+- **Organization**: CodeAlpha
+- **Project Category**: Minor Project — Data Science & Data Engineering
+- **Core Stack**: Apache Spark 3.5 (PySpark), Spark MLlib, Python 3, Matplotlib
 - **GitHub Repository**: [Swarajbabu/SLEEP-HEALTH-ANALYSIS](https://github.com/Swarajbabu/SLEEP-HEALTH-ANALYSIS)
 
 ---
